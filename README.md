@@ -1,5 +1,6 @@
 # Lab_ZeroLogon - Exploitation Vulnérabilité DC (ZeroLogon - CVE-2020-1472)
-
+Elif JAFFRES
+13/02/2026
 Ce laboratoire documente la mise en place et l'exploitation de la vulnérabilité **ZeroLogon** (CVE-2020-1472) sur un contrôleur de domaine Windows Server 2019.
 
 ## 📋 Prérequis et Architecture
@@ -229,3 +230,4 @@ Test de connexion complet via Bureau à Distance avec le compte créé.
 *   [SecuraBV/CVE-2020-1472](https://github.com/SecuraBV/CVE-2020-1472)
 *   [Sq00ky/Zero-Logon-Exploit](https://github.com/Sq00ky/Zero-Logon-Exploit)
 *   [Impacket](https://github.com/fortra/impacket)
+
